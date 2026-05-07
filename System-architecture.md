@@ -19,7 +19,7 @@
 │  │  - Writes events to SQLite   │                           │
 │  │  - Proxies GPIO commands     │                           │
 │  └──────────────┬───────────────┘                           │
-│                 │ HTTP fetch to :4000                        │
+│                 │ HTTP fetch to :4000                       │
 │  ┌──────────────▼───────────────┐                           │
 │  │  Python GPIO Server :4000    │  (piGPIO_controller.py)   │
 │  │  - Controls GPIO pins        │                           │
@@ -27,7 +27,7 @@
 │  │  - Background door thread    │                           │
 │  │  - Runs temperature.py       │                           │
 │  └──────────────┬───────────────┘                           │
-│                 │ subprocess / GPIO                          │
+│                 │ subprocess / GPIO                         │
 │  ┌──────────────▼───────────────┐                           │
 │  │  Hardware Layer              │                           │
 │  │  - Relay → LED Strip         │                           │
