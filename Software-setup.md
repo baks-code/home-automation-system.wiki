@@ -34,7 +34,6 @@ ejs | HTML templating
 better-sqlite3 | SQLite database (synchronous)
 bcrypt | Password hashing
 express-session | Login session management
-http-proxy-middleware | Available for proxying if needed
 
 
 <p>The <code>.gitignore</code> already excludes <code>token.json</code>, <code>*.db</code>, and <code>.env</code>.</p>
