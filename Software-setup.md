@@ -46,7 +46,6 @@ http-proxy-middleware | Available for proxying if needed
 ├── upload.py              # Motion capture → Cloudinary uploader
 ├── temperature.py         # DHT22 one-shot reader
 ├── motion.py              # Standalone motion script (legacy)
-├── test.py                # Google OAuth token generator (legacy)
 ├── package.json
 ├── event_history.db       # SQLite database (gitignored)
 ├── public/
