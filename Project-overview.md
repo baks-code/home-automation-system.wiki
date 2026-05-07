@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Project Overview</h1>
-<p>InteliSec is a data communications project that turns a Raspberry Pi 2 into a smart home security hub. Rather than relying on disconnected apps or continuous video recording, it offers a unified web dashboard where each sensor can be independently enabled or disabled — reducing unnecessary data storage and power consumption.</p>
+<p>InteliSec is a data communications project that turns a Raspberry Pi 2 into a smart home security hub. Rather than relying on disconnected apps or continuous video recording, it offers a unified web dashboard where each sensor can be independently enabled or disabled, reducing unnecessary data storage and power consumption.</p>
 <hr>
 <h2>Problem Statement</h2>
 <p>Most security setups are fragmented — a separate app for lights, another for cameras, and no unified view. Continuous recording also generates enormous amounts of redundant footage. InteliSec solves both problems with a single dashboard and event-driven capture.</p>
