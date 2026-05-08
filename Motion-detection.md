@@ -53,7 +53,7 @@ Cloudinary returns a direct `https://res.cloudinary.com/...` URL that browsers c
 ## Viewing Captures
 
 In the **History** page:
-- The most recent image capture is shown as a full-width hero banner.
+- The most recent image capture is shown as a full-width banner.
 - All motion events appear in the event log table.
 - Clicking a row opens a modal with the full image.
 
