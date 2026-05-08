@@ -13,9 +13,6 @@ VCC | 5V (Pin 2)
 GND | GND
 IN | GPIO 17 (Pin 11)
 
-<h3>RPi Camera Module V2</h3>
-<p>Connected to the dedicated <strong>CSI camera port</strong> on the Pi. Images are captured using <code>rpicam-still</code> (the modern replacement for <code>raspistill</code>).</p>
-<hr>
 <h2>Physical Images</h2>
 <h3>Motion sensor mounted in corner</h3>
 <p><em>(See <code>image.jpg</code> / <code>temp_image.jpg</code> in repo for sample captured images)</em></p>
