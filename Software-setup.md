@@ -3,7 +3,7 @@
 <!--StartFragment--><html><head></head><body><h1>Software Setup</h1>
 <h2>Prerequisites</h2>
 <ul>
-<li>Raspberry Pi OS (Bullseye or later)</li>
+<li>Raspberry Pi OS</li>
 <li>Node.js 18+</li>
 <li>Python 3</li>
 <li><code>rpicam-still</code> (comes with modern RPi OS)</li>
@@ -12,13 +12,6 @@
 <h2>Project Location on the Pi</h2>
 <p>All files live at:</p>
 <pre><code>/home/bucks/.playground/homeServer/home-automation-system/
-</code></pre>
-<hr>
-<h2>Clone the Repository</h2>
-<pre><code class="language-bash">mkdir -p /home/bucks/.playground/homeServer
-cd /home/bucks/.playground/homeServer
-git clone https://github.com/&lt;your-username&gt;/home-automation-system.git
-cd home-automation-system
 </code></pre>
 <hr>
 <h2>Node.js Server Setup</h2>
