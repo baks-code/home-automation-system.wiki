@@ -18,7 +18,7 @@
 <h3>📸 Motion-Activated Imaging</h3>
 <p>A PIR sensor (HC-SR501) triggers the 8MP RPi Camera when motion is detected.</p>
 <ul>
-<li><strong>Enabled:</strong> Captures a still image, uploads it to <strong>Cloudinary</strong>, and posts the image URL to the web server for display in the History tab.</li>
+<li><strong>Enabled:</strong> When motion is detected -> captures a still image -> uploads it to <strong>Cloudinary</strong> -> posts the image URL to the web server and saved to the database. Used for html src to display in the History tab.</li>
 <li><strong>Disabled:</strong> Pipeline is completely inactive.</li>
 </ul>
 <blockquote>
