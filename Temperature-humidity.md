@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Temperature &amp; Humidity</h1>
-<p>The DHT22 sensor provides a live readout of room temperature and humidity on the dashboard. Unlike the other sensors, it cannot be toggled — it is always active as a passive environmental monitor.</p>
+<p>The DHT22 sensor provides a live readout of room temperature and humidity on the dashboard. Unlike the other sensors, it cannot be toggled, it is always active as a passive environmental monitor.</p>
 <hr>
 <h2>How It Works</h2>
 <p>The dashboard calls <code>GET /temperature</code> on page load. Node.js forwards this to the Python GPIO server at <code>GET http://127.0.0.1:4000/temperature</code>, which runs <code>temperature.py</code> as a subprocess and returns its stdout.</p>
