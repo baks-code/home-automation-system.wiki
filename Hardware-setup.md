@@ -1,7 +1,6 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Hardware Setup</h1>
-<hr>
 <h2>Raspberry Pi Connection</h2>
 <p>The Pi is connected to the home router via <strong>ethernet</strong> for a stable, low-latency connection. Wi-Fi was avoided for reliability in a server context.</p>
 <hr>
