@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Hardware Setup</h1>
 <h2>Raspberry Pi Connection</h2>
-<p>The Pi is connected to the home router via <strong>ethernet</strong> for a stable, low-latency connection. Wi-Fi was avoided for reliability in a server context.</p>
+<p>The Pi is connected to the home router via <strong>ethernet</strong> for a stable, low-latency connection. Wi-Fi was avoided because Raspberry Pi 2 (Model B) does not have built-in WiFi or Bluetooth.</p>
 <hr>
 <h2>GPIO Wiring Reference (BCM numbering)</h2>
 <h3>5V Relay (Light Control)</h3>
