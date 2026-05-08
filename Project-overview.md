@@ -13,7 +13,7 @@
 <p>A magnetic reed switch tracks the physical state of a door.</p>
 <ul>
 <li><strong>Enabled:</strong> Every open/close event is recorded in the database.</li>
-<li><strong>Disabled:</strong> Sensor is ignored; no logs generated.</li>
+<li><strong>Disabled:</strong> Sensor is ignored, no logs generated.</li>
 </ul>
 <h3>📸 Motion-Activated Imaging</h3>
 <p>A PIR sensor (HC-SR501) triggers the 8MP RPi Camera when motion is detected.</p>
