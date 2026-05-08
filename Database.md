@@ -47,7 +47,7 @@ DOOR_DISABLED | User disabled the door sensor from dashboard
 <hr>
 <h2>Notes</h2>
 <ul>
-<li><code>better-sqlite3</code> is synchronous, which simplifies the Node.js code — no async/await needed for DB operations.</li>
+<li><code>better-sqlite3</code> is synchronous, which simplifies the Node.js code, no async/await needed for DB operations.</li>
 <li>The <code>event_history.db</code> file is excluded from Git via <code>.gitignore</code> to avoid committing potentially sensitive log data.</li>
 <li>The <code>url</code> field is <code>NULL</code> for all non-image events (lights, door, sensor toggles).</li>
 </ul></body></html><!--EndFragment-->
