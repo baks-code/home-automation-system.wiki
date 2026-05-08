@@ -22,7 +22,7 @@
 <li><strong>Disabled:</strong> Pipeline is completely inactive.</li>
 </ul>
 <h3>🌡️ Temperature &amp; Humidity</h3>
-<p>A DHT22 sensor provides a passive, always-on readout of current room temperature and humidity on the dashboard. This sensor cannot be toggled off — it is a read-only ambient monitor.</p>
+<p>A DHT22 sensor provides a passive, always-on readout of current room temperature and humidity on the dashboard. This sensor cannot be toggled off, it is a read-only ambient monitor.</p>
 <hr>
 <h2>Hardware List</h2>
 
