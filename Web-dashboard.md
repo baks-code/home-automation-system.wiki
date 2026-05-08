@@ -72,4 +72,4 @@ The UI uses a custom dark Material Design 3 color palette with:
 - Ambient radial gradient blobs in corners
 - Blue glow effect on active/ON cards
 
-Typography is **Inter** throughout. Icons are **Material Symbols Outlined** from Google Fonts.
+Icons are **Material Symbols Outlined** from Google Fonts.
