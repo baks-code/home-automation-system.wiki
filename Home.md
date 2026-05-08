@@ -34,6 +34,3 @@ Page | Description
                                                   Cloudinary)     → Node.js DB)
 </code></pre></body></html><!--EndFragment-->
 </body>
-</html># InteliSec — Home Automation & Security System
-
-**InteliSec** is a Raspberry Pi-based smart home security system that integrates motion detection, door monitoring, lighting control, and environmental sensing into a single web-accessible dashboard.
