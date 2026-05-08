@@ -12,7 +12,7 @@ The HC-SR501 requires approximately **60 seconds** to calibrate on power-up. `mo
 
 In the integrated `piGPIO_controller.py`, the warmup is skipped since the thread only activates when the user enables motion from the dashboard — by which point the sensor should already be stable.
 
-A **10-second cooldown** between captures prevents a single motion event from triggering hundreds of uploads.
+A **10-second cooldown** between captures prevents a single motion event from triggering hundreds of uploads, this cooldown can be adjusted.
 
 ---
 
