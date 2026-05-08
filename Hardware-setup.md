@@ -13,11 +13,6 @@ VCC | 5V (Pin 2)
 GND | GND
 IN | GPIO 17 (Pin 11)
 
-<h2>Physical Images</h2>
-<h3>Motion sensor mounted in corner</h3>
-<p><em>(See <code>image.jpg</code> / <code>temp_image.jpg</code> in repo for sample captured images)</em></p>
-<p>The camera is mounted in a ceiling corner pointing down toward the door area. The PIR sensor is positioned nearby for consistent trigger coverage.</p>
-<hr>
 <h2>Checklist: Verifying Components</h2>
 <p>Before running the software, confirm each component works:</p>
 <ul>
