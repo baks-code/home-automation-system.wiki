@@ -26,7 +26,7 @@ GET | /temperature | Runs temperature.py as subprocess, returns {temp},{humidity
 
 
 <blockquote>
-<p>This server listens on <code>0.0.0.0:4000</code> but is only ever called from <code>127.0.0.1</code> by Node.js. It is not exposed to the internet.</p>
+<p>This server listens on port <code>4000</code>, it is not exposed to the internet.</p>
 </blockquote>
 <hr>
 <h2>Background Threads</h2>
