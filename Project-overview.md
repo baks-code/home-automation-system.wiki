@@ -12,7 +12,7 @@
 <h3>🚪 Door Monitoring</h3>
 <p>A magnetic reed switch tracks the physical state of a door.</p>
 <ul>
-<li><strong>Enabled:</strong> Every open/close event is recorded in the SQLite database.</li>
+<li><strong>Enabled:</strong> Every open/close event is recorded in the database.</li>
 <li><strong>Disabled:</strong> Sensor is ignored; no logs generated.</li>
 </ul>
 <h3>📸 Motion-Activated Imaging</h3>
