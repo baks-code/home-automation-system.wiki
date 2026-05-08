@@ -21,9 +21,6 @@
 <li><strong>Enabled:</strong> When motion is detected -> captures a still image -> uploads it to <strong>Cloudinary</strong> -> posts the image URL to the web server and saved to the database. Used for html src to display in the History tab.</li>
 <li><strong>Disabled:</strong> Pipeline is completely inactive.</li>
 </ul>
-<blockquote>
-<p><strong>Note:</strong> The project originally used Google Drive for image storage. It was switched to Cloudinary because Cloudinary provides a direct <code>https://</code> URL that can be embedded directly in an <code>&lt;img&gt;</code> tag — Google Drive's sharing URLs do not render inline in browsers without workarounds.</p>
-</blockquote>
 <h3>🌡️ Temperature &amp; Humidity</h3>
 <p>A DHT22 sensor provides a passive, always-on readout of current room temperature and humidity on the dashboard. This sensor cannot be toggled off — it is a read-only ambient monitor.</p>
 <hr>
