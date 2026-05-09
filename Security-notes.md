@@ -52,7 +52,7 @@ upload.py | Cloudinary api_key and api_secret
 <p>The <code>.gitignore</code> excludes:</p>
 <ul>
 <li><code>node_modules/</code></li>
-<li><code>*.db</code> / <code>*.sqlite</code> — database files with event history</li>
+<li><code>*.db</code> / <code>*.sqlite</code> database files with event history</li>
 <li><code>.env</code> — environment variables</li>
 <li><code>token.json</code> — OAuth credentials</li>
 <li><code>__pycache__/</code> and compiled Python files</li>
