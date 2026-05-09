@@ -13,13 +13,6 @@
 </ul>
 <p>The Pi's internal <strong>pull-up resistor</strong> (<code>GPIO.PUD_UP</code>) keeps the line HIGH by default, so an open circuit (door open) reads as <code>1</code>.</p>
 <hr>
-<h2>Enabling / Disabling</h2>
-<p>The door sensor can be toggled from the dashboard. This controls whether events are <strong>logged</strong> — the physical state is always being read.</p>
-<ul>
-<li><strong>Enabled:</strong> every open/close transition is Posted to Node.js and recorded in the database</li>
-<li><strong>Disabled:</strong> physical state is still tracked internally but nothing is logged or reported</li>
-</ul>
-<hr>
 <h2>Event Flow</h2>
 <pre><code>Door opens (magnet moves away)
         │
