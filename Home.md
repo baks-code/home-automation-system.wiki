@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>InteliSec — Home Automation &amp; Security System</h1>
+<!--StartFragment--><html><head></head><body><h1>InteliSec - Home Automation &amp; Security System</h1>
 <p><strong>InteliSec</strong> is a Raspberry Pi-based smart home security system that integrates motion detection, door monitoring, lighting control, and environmental sensing into a single web-accessible dashboard.</p>
 <p>The system is live at <strong><a href="https://datacommunication.dpdns.org/">https://datacommunication.dpdns.org</a></strong> via a Cloudflare tunnel.</p>
 <hr>
