@@ -4,16 +4,8 @@
 <h2>Raspberry Pi Connection</h2>
 <p>The Pi is connected to the home router via <strong>ethernet</strong> for a stable, low-latency connection. Wi-Fi was avoided because Raspberry Pi 2 (Model B) does not have built-in WiFi or Bluetooth.</p>
 <hr>
-<h2>GPIO Wiring Reference (BCM numbering)</h2>
-<h3>5V Relay (Light Control)</h3>
 
-Relay Pin | Pi Connection
--- | --
-VCC | 5V (Pin 2)
-GND | GND
-IN | GPIO 17 (Pin 11)
-
-<h2>Checklist: Verifying Components</h2>
+<h2>Verifying Components</h2>
 <p>Before running the software, confirm each component works:</p>
 <ul>
 <li>[ ] Relay: toggles LED strip when GPIO 17 is driven LOW</li>
